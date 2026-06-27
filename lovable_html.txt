@@ -1,0 +1,88 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste Lovable</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      text-align: center;
+      width: 350px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background: #38bdf8;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      color: #0f172a;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    #status {
+      margin-top: 20px;
+      font-size: 14px;
+      color: #22c55e;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Teste Lovable</h1>
+    <p>Arquivo HTML simples para validação de deploy e funcionamento.</p>
+
+    <button onclick="testar()">Executar Teste</button>
+
+    <div id="status"></div>
+  </div>
+
+  <script>
+    function testar() {
+      const agora = new Date();
+
+      document.getElementById("status").innerHTML =
+        "✅ Teste executado com sucesso em: " +
+        agora.toLocaleString("pt-BR");
+    }
+
+    console.log("Arquivo de teste Lovable carregado com sucesso.");
+  </script>
+
+</body>
+</html>
+```
